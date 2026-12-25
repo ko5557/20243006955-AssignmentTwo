@@ -28,6 +28,9 @@
         <activity
             android:name=".PlayerActivity"
             android:noHistory="true" />
+
+        <activity
+            android:name=".LeaderboardActivity" />
     </application>
 
 </manifest>
