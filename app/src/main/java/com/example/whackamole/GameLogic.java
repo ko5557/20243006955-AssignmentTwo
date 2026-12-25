@@ -14,8 +14,8 @@ import java.util.Random;
 
 public class GameLogic {
 
-    public static final long MOLE_DISPLAY_TIME = 1000;
-    public static final long GAME_DURATION = 30000;
+    private static final long MOLE_DISPLAY_TIME = 1000;
+    private static final long GAME_DURATION = 30000;
 
     private int currentScore;
     private int timeRemaining;
