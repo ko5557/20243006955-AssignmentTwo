@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build
+/captures
+/app/build/
+.DS_Store
+*.pdf
+*.docx
+/Resources/
+/Screenshots and diagrams/
+/.reasonix/
